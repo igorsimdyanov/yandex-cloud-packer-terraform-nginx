@@ -1,0 +1,8 @@
+#cloud-config
+users:
+  - name: igorsimdyanov
+    groups: sudo
+    shell: /bin/bash
+    sudo: ['ALL=(ALL) NOPASSWD:ALL']
+    ssh_authorized_keys:
+      - ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCZH4p53IcXFJZTUihEoNLj+uRmLU6TIVVgpYMPlpjOm53ENw4Ufn5cOvbL4SKB2gFYqWED5tXPAwRtN3wguNaE3iJ5zBXbENkD9DuoEjbWU2+ZEB+0ozSVfuQ+4cx72B/lULoEQwrNg0/+mq2swWYKtlwev5s/h35BrqkyZM3zSsZy2qOTEiRKizzTxSvdwkHc0Fc3YeaRGGT7m/BLv+xPDMFiMejgzNfH3dSKs2QGwWcgv9AFQQXwfOrR+4iTEmoCdZaRHdXdI8EhFSQfRlevR30tgDUQiblpw7mI2MVg2ahmIfCuGCpoXrTipKddQdw6RHwluBjw2ABdk2CjNptz igorsimdyanov@gmail.com
